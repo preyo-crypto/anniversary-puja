@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary, Puja</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="hearts" id="hearts"></div>
+
+  <button id="musicBtn" class="music-btn" type="button">Play Music</button>
+
+  <audio id="bgMusic" loop>
+    <source src="romantic-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main class="wrapper">
+    <section class="hero section">
+      <div class="card hero-card">
+        <p class="top-line">For My Beautiful Wife</p>
+        <h1>Happy Anniversary, Puja ❤️</h1>
+        <p class="hero-text">
+          This is not just a website.<br />
+          This is a little world made only for you.
+        </p>
+        <button class="primary-btn" id="openStoryBtn" type="button">Open Our Story</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>The Day Everything Changed</h2>
+        <p class="text">
+          Our first meet was on <span class="highlight">22 April 2025</span>.<br />
+          Since that day, my life has felt softer, brighter, and more meaningful.
+        </p>
+        <div class="date-box">
+          <p>First Meet</p>
+          <h3>22 April 2025</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>A Letter For You</h2>
+        <p id="typedText" class="typed-text"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>The Story of Us</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4>22 April 2025</h4>
+              <p>We met, and my heart quietly knew you were someone special.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4>Little Conversations</h4>
+              <p>Every talk with you became something I started waiting for.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4>Beautiful Memories</h4>
+              <p>Moments with you slowly became my favorite part of life.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="dot"></span>
+            <div>
+              <h4>Today</h4>
+              <p>Today I celebrate not just an anniversary, but the blessing of having you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Our Precious Memories</h2>
+        <p class="text">Every photo of us holds a piece of my heart.</p>
+
+        <div class="gallery">
+          <div class="memory-card">
+            <img src="images/pic1.jpg" alt="Memory 1" loading="lazy" />
+            <p>This smile still makes my whole day better.</p>
+          </div>
+
+          <div class="memory-card">
+            <img src="images/pic2.jpg" alt="Memory 2" loading="lazy" />
+            <p>A moment I wish I could relive again and again.</p>
+          </div>
+
+          <div class="memory-card">
+            <img src="images/pic3.jpg" alt="Memory 3" loading="lazy" />
+            <p>You made even ordinary moments feel magical.</p>
+          </div>
+
+          <div class="memory-card">
+            <img src="images/pic4.jpg" alt="Memory 4" loading="lazy" />
+            <p>Every memory with you feels warm and safe.</p>
+          </div>
+
+          <div class="memory-card">
+            <img src="images/pic5.jpg" alt="Memory 5" loading="lazy" />
+            <p>This is one of my favorite versions of happiness.</p>
+          </div>
+
+          <div class="memory-card">
+            <img src="images/pic6.jpg" alt="Memory 6" loading="lazy" />
+            <p>No matter where we are, with you it always feels like home.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Reasons I Love You</h2>
+
+        <div class="reasons-grid">
+          <div class="reason-box">Your smile</div>
+          <div class="reason-box">Your kindness</div>
+          <div class="reason-box">Your eyes</div>
+          <div class="reason-box">Your care</div>
+          <div class="reason-box">Your voice</div>
+          <div class="reason-box">Your presence</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>My Promises To You</h2>
+
+        <div class="promise-list">
+          <div class="promise-item">I will choose you again and again.</div>
+          <div class="promise-item">I will protect your smile.</div>
+          <div class="promise-item">I will stand beside you through every season.</div>
+          <div class="promise-item">I will love you more gently and more deeply.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card final-card">
+        <h2 class="final-heading">My Final Words For You</h2>
+        <p class="text">
+          Puja, thank you for being my peace, my happiness, and my most beautiful blessing.
+        </p>
+
+        <button class="primary-btn glow-btn" id="finalRevealBtn" type="button">
+          Click For Final Surprise
+        </button>
+
+        <div id="finalMessage" class="final-message hidden">
+          <h1>Happy Anniversary, My Love ❤️</h1>
+          <p>
+            If I had one wish,<br />
+            it would be to celebrate every anniversary of my life with you.
+          </p>
+          <p>
+            Love clearly,<br />
+            <span>Preyo</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
